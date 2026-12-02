@@ -70,11 +70,16 @@ steps for their settings.
 ## Standalone installation
 
 VeloGP needs Python ≥ 3.10 and is installed with pip, which also installs its
-dependencies:
+dependencies. To install the latest release:
 
 ```bash
-pip install git+https://github.com/oist/VeloGP.git
+pip install git+https://github.com/oist/VeloGP.git@latest-release
 ```
+
+The tag `latest-release` always points to the newest
+[release](https://github.com/oist/VeloGP/releases). To install a particular
+release instead, replace it with that release's tag (e.g. `@v1.0`), or leave out
+`@latest-release` to install the current development version from `master`.
 
 This installs the commands `velogp` and `velomix`, which are equivalent to
 `python -m velogp` and `python -m velogp.velomix`.
